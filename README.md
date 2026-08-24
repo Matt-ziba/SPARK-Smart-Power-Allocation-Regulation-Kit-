@@ -119,4 +119,4 @@ I think I met all of my requirements very well, and am overall happy with the de
 |WA1250|WESTINGHOUSE|ANY RETAILER|MAIN SLA BATTERY|$15,54|1  |2  |$31,08 |660,76 Kč  |
 |  TOTAL COST    |            |            |                |      |   |   |$112,61|2 394,09 Kč|
 
-In addition, I would assume about 15USD for shipping from different retailers. This comes out to a final cost of 160USD. Which includes the batteries and the SWD programmer, the board itself is about 100USD.
+Combined with shipping, everything turns out to be about 185USD.
