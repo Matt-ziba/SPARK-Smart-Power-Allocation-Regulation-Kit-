@@ -689,7 +689,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "symbol:ARG06FTC1200"
+		(symbol "symbol:1RC0603J0103"
 			(pin_numbers
 				(hide yes)
 			)
@@ -711,7 +711,7 @@
 					)
 				)
 			)
-			(property "Value" "ARG06FTC1200"
+			(property "Value" "1RC0603J0103"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -721,7 +721,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprint:R1206"
+			(property "Footprint" "footprint:R0603"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -733,7 +733,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://item.szlcsc.com/311874.html"
+			(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
 				(at -2.286 0.127 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -756,7 +756,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C294122"
+			(property "LCSC" "C54531638"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -767,7 +767,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "C294122"
+			(property "ki_keywords" "C54531638"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -778,501 +778,7 @@
 					)
 				)
 			)
-			(symbol "ARG06FTC1200_0_1"
-				(rectangle
-					(start -2.54 1.016)
-					(end 2.54 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin unspecified line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "symbol:C0603C105K8PACTU"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "C0603C105K8PACTU"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "footprint:C0603"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://item.szlcsc.com/362304.html"
-				(at -2.286 0.127 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C696361"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "C696361"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C0603C105K8PACTU_0_1"
-				(polyline
-					(pts
-						(xy -0.508 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 -2.032) (xy -0.508 2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 2.032) (xy 0.508 -2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 0.508 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "symbol:CC1206X7R50V105JN"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "CC1206X7R50V105JN"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "footprint:C1206"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://item.szlcsc.com/89171.html"
-				(at -2.286 0.127 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C54157550"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "C54157550"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CC1206X7R50V105JN_0_1"
-				(polyline
-					(pts
-						(xy -0.508 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 -2.032) (xy -0.508 2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 2.032) (xy 0.508 -2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 0.508 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "symbol:CL1206JN10KPS"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "CL1206JN10KPS"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "footprint:R1206"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://item.szlcsc.com/311874.html"
-				(at -2.286 0.127 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C50397285"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "C50397285"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CL1206JN10KPS_0_1"
+			(symbol "1RC0603J0103_0_1"
 				(rectangle
 					(start -2.54 1.27)
 					(end 2.54 -1.27)
@@ -1323,287 +829,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "symbol:CRCW0402100KFKED"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "CRCW0402100KFKED"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "footprint:R0402"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://item.szlcsc.com/323315.html"
-				(at -2.286 0.127 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C481918"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "C481918"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CRCW0402100KFKED_0_1"
-				(rectangle
-					(start -2.54 1.27)
-					(end 2.54 -1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin unspecified line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "symbol:CRCW040243K2FKED"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "CRCW040243K2FKED"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "footprint:R0402"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C2076628.pdf?spm=wm.sxq.inf.ggs___wm.fly.bg.0.xh&lcsc_vid=RAAMBVUAQFdfX1FfFVFWVwFRT1YPX10DRgVXU1RVQQAxVlNeQlNZV1dVRlBfVzsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slT1ZeUFdRWQkaCgg%3D"
-				(at -2.286 0.127 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C2076628"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "C2076628"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CRCW040243K2FKED_0_1"
-				(rectangle
-					(start -2.54 1.016)
-					(end 2.54 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "symbol:GCJ188R72A104KA01D"
+		(symbol "symbol:2F01MC105X3M9D0"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1625,7 +851,7 @@
 					)
 				)
 			)
-			(property "Value" "GCJ188R72A104KA01D"
+			(property "Value" "2F01MC105X3M9D0"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1647,7 +873,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(property "Datasheet" "https://www.lcsc.com/product-detail/C54824972.html?spm=wm.fly.bg.1.xh___wm.sy.dhl.mly.13-0-3&lcsc_vid=EVULU1xWRQILAwYHFQBcV1cCE1ldUldTTgBYAV1UTlkxVlNeQVhfVFNfRFFXVDtW"
 				(at -2.286 0.127 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1670,7 +896,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C161117"
+			(property "LCSC" "C54824972"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1681,7 +907,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "C161117"
+			(property "ki_keywords" "C54824972"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1692,184 +918,7 @@
 					)
 				)
 			)
-			(symbol "GCJ188R72A104KA01D_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.508) (xy 2.032 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -0.508) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 -0.508) (xy -2.032 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at 0 -5.08 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 5.08 270)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "symbol:GRM155R71C104KA88D"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "GRM155R71C104KA88D"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "footprint:C0402"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://item.szlcsc.com/15869.html"
-				(at -2.286 0.127 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C71629"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "C71629"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GRM155R71C104KA88D_0_1"
+			(symbol "2F01MC105X3M9D0_0_1"
 				(polyline
 					(pts
 						(xy -0.508 0) (xy -2.54 0)
@@ -1938,6 +987,920 @@
 				)
 				(pin unspecified line
 					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "symbol:AC0603FR-7W4K7L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "AC0603FR-7W4K7L"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "footprint:R0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C5936495"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C5936495"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AC0603FR-7W4K7L_0_1"
+				(rectangle
+					(start -2.54 1.27)
+					(end 2.54 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "symbol:CGA0603X7R224K500JT"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CGA0603X7R224K500JT"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "footprint:C0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/362304.html"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C6119835"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C6119835"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CGA0603X7R224K500JT_0_1"
+				(polyline
+					(pts
+						(xy -0.508 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -2.032) (xy -0.508 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 2.032) (xy 0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "symbol:CRCW0603100KFKEC"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CRCW0603100KFKEC"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "footprint:R0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/product-detail/C5369222.html?spm=wm.fly.bg.0.xh___wm.sy.dhl.mly.13-6-1&lcsc_vid=RQIMV1xVQlkLUFxfElVWVFxQTllZBQZUFlBfVVZQTlcxVlNeQVhWUlZfR1BdVTsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slQlVXVVVQQ1VADxALGw%3D%3D"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C5369222"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C5369222"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CRCW0603100KFKEC_0_1"
+				(rectangle
+					(start -2.54 1.27)
+					(end 2.54 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "symbol:CRCW0603120RFKEA"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CRCW0603120RFKEA"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "footprint:R0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C844736"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C844736"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CRCW0603120RFKEA_0_1"
+				(rectangle
+					(start -2.54 1.27)
+					(end 2.54 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "symbol:CRCW060343K2FKEA"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CRCW060343K2FKEA"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "footprint:R0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/product-detail/C843954.html?spm=wm.fly.bg.0.xh&lcsc_vid=RQIMV1xVQlkLUFxfElVWVFxQTllZBQZUFlBfVVZQTlcxVlNeQVhWUVZSTlFdUzsOAxUeFF5JWBYZEEoKFBINSQcJGk4NBhADEA4cHktXRlhXSQwSGg0%3D"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C843954"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C843954c"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CRCW060343K2FKEA_0_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "symbol:GCM188R71H104KA57J"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GCM188R71H104KA57J"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "footprint:C0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/362304.html"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C3011652"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C3011652"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GCM188R71H104KA57J_0_1"
+				(polyline
+					(pts
+						(xy -102.1082 76.2002) (xy -104.1402 76.2002)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -102.1082 74.1681) (xy -102.1082 78.2322)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -101.0922 78.2322) (xy -101.0922 74.1681)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -99.0602 76.2002) (xy -101.0922 76.2002)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -106.68 76.2 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -96.52 76.2 180)
 					(length 2.54)
 					(name "2"
 						(effects
@@ -2480,146 +2443,6 @@
 				)
 				(pin input line
 					(at 3.81 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "symbol:HRC1206J472_HNTN"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "HRC1206J472_HNTN"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "footprint:R1206"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://item.szlcsc.com/311874.html"
-				(at -2.286 0.127 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C54921644"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "C54921644"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "HRC1206J472_HNTN_0_1"
-				(rectangle
-					(start -2.54 1.27)
-					(end 2.54 -1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin unspecified line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 5.08 0 180)
 					(length 2.54)
 					(name "2"
 						(effects
@@ -5985,6 +5808,186 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "symbol:SMQS-01B-TP"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SMQS-01B-TP"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "footprint:SW-TH_L3.96-W9.9"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20230428/BECBF613F67C0CF733CC6E01F0CA4E67.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C5299513"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C5299513"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SMQS-01B-TP_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -3.81 1.27)
+					(radius 0.381)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -2.54 0.635)
+					(end 2.54 -0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.635) (xy 0 -0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "1"
+					(at 4.4526 0.4877 900)
+					(effects
+						(font
+							(size 2.286 2.286)
+						)
+						(justify left bottom)
+					)
+				)
+				(pin unspecified line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "symbol:SMQS-03R-TP"
 			(pin_names
 				(hide yes)
@@ -6986,7 +6989,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "symbol:TCC1206X7R224K500DTS"
+		(symbol "symbol:TCC0603X7R105K250CT"
 			(pin_numbers
 				(hide yes)
 			)
@@ -7008,7 +7011,7 @@
 					)
 				)
 			)
-			(property "Value" "TCC1206X7R224K500DTS"
+			(property "Value" "TCC0603X7R105K250CT"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7018,7 +7021,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprint:C1206"
+			(property "Footprint" "footprint:C0603"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7030,7 +7033,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://item.szlcsc.com/89171.html"
+			(property "Datasheet" "https://item.szlcsc.com/362304.html"
 				(at -2.286 0.127 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7053,7 +7056,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C48986190"
+			(property "LCSC" "C380328"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7064,7 +7067,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "C48986190"
+			(property "ki_keywords" "C380328"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7075,10 +7078,10 @@
 					)
 				)
 			)
-			(symbol "TCC1206X7R224K500DTS_0_1"
+			(symbol "TCC0603X7R105K250CT_0_1"
 				(polyline
 					(pts
-						(xy -0.508 0) (xy -2.54 0)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -7090,7 +7093,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.508 -2.032) (xy -0.508 2.032)
+						(xy 0 2.54) (xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -7102,7 +7105,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.508 2.032) (xy 0.508 -2.032)
+						(xy 0 -0.508) (xy 0 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -7114,7 +7117,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 0) (xy 0.508 0)
+						(xy 2.032 -0.508) (xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -7125,7 +7128,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -5.08 0 0)
+					(at 0 -5.08 90)
 					(length 2.54)
 					(name "1"
 						(effects
@@ -7143,7 +7146,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 5.08 0 180)
+					(at 0 5.08 270)
 					(length 2.54)
 					(name "2"
 						(effects
@@ -7919,31 +7922,19 @@
 		(at 135.89 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "05c53ca1-8cd4-4e8a-8d27-19d1dd934e00")
-	)
-	(junction
-		(at 128.27 105.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0a271781-cc1c-4093-b677-0a53c929ace1")
-	)
-	(junction
-		(at 59.69 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0e0d8365-b07e-44bd-9513-e7db92dab5f4")
+		(uuid "0cab5555-848e-413e-b7de-100446913817")
 	)
 	(junction
 		(at 59.69 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "16772f69-a2a1-40aa-9148-6d32807f3418")
+		(uuid "1cebc2a2-f275-4ba8-9e3b-cd90bea5bd32")
 	)
 	(junction
 		(at 139.7 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1b7e6fc6-7c50-4b6d-808c-ac3fd6189a06")
+		(uuid "1deb300d-20a2-4836-846b-0af1f3632f66")
 	)
 	(junction
 		(at 64.77 69.85)
@@ -7958,10 +7949,22 @@
 		(uuid "22aff499-8f36-43b6-93cb-85c77cf2f199")
 	)
 	(junction
-		(at 179.07 71.12)
+		(at 241.935 32.385)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3f2a1993-ab7f-47cf-ac9a-32f634e651eb")
+		(uuid "24fc35d2-d8f3-4b17-9da6-29062cadabeb")
+	)
+	(junction
+		(at 210.82 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2fe0f44c-1532-4c09-872c-b717b4f49f94")
+	)
+	(junction
+		(at 59.69 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c9f4139-a653-4423-8293-eaf8a05ff5ec")
 	)
 	(junction
 		(at 187.96 117.475)
@@ -7980,12 +7983,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "41e45e58-80c2-4afc-bdfb-669a81cb5a46")
-	)
-	(junction
-		(at 276.225 37.465)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4d96928c-9a40-44ea-a719-c76e775d64df")
 	)
 	(junction
 		(at 195.58 26.67)
@@ -8012,12 +8009,6 @@
 		(uuid "534cfc29-bfcc-4e69-a7c7-acb27d1f4ceb")
 	)
 	(junction
-		(at 198.755 117.475)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "54374e8e-6b55-4758-b715-a9a9ea3e00d7")
-	)
-	(junction
 		(at 165.1 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8028,12 +8019,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "598ec7dc-c4dd-4795-8a95-8044b2fb1d83")
-	)
-	(junction
-		(at 74.295 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "59ca62ad-b844-4807-8c93-6598a89a1ffc")
 	)
 	(junction
 		(at 250.825 81.28)
@@ -8052,6 +8037,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7765da01-5267-4357-9070-c1584eff5a71")
+	)
+	(junction
+		(at 274.32 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7a0780ff-787c-48c9-9305-80f97099216f")
 	)
 	(junction
 		(at 140.97 24.13)
@@ -8084,12 +8075,6 @@
 		(uuid "9f94c9df-6f04-4691-a361-c53a9a587ebe")
 	)
 	(junction
-		(at 59.69 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a9b74602-9852-4619-9878-8a03228186c7")
-	)
-	(junction
 		(at 250.825 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8114,6 +8099,18 @@
 		(uuid "c6c710cd-a802-4ae9-953f-50f09e002e3c")
 	)
 	(junction
+		(at 276.225 37.465)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de3d4e1d-bf6b-45e8-8c73-c630f35a38cc")
+	)
+	(junction
+		(at 179.07 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e06a8915-23d3-4c6c-9cbc-8e41b609e9d5")
+	)
+	(junction
 		(at 148.59 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8132,10 +8129,16 @@
 		(uuid "e80ac7b2-cd0c-44b6-9d73-1a28bab0a2f8")
 	)
 	(junction
-		(at 274.32 68.58)
+		(at 77.47 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ec0dff70-916f-4a39-8e20-58917deb7fbc")
+		(uuid "f278e55a-6137-434f-9b40-d5237ee54797")
+	)
+	(junction
+		(at 198.755 117.475)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f28e8982-7460-4dde-aae9-1cba44d8dd69")
 	)
 	(junction
 		(at 189.23 26.67)
@@ -8144,22 +8147,14 @@
 		(uuid "f436f0b1-7852-42aa-8b5e-d5c7a7a81fa4")
 	)
 	(junction
-		(at 210.185 122.555)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fc54f8d4-e740-43ec-b257-b2f69992fdbe")
-	)
-	(junction
-		(at 241.935 32.385)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fd74fef4-acf2-471c-9180-02339f1b24ac")
-	)
-	(junction
 		(at 223.52 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "feee80bf-d255-4da3-93d9-8cf9ff608248")
+	)
+	(no_connect
+		(at 248.285 127.635)
+		(uuid "08b230d1-d104-4b90-95bf-2899637ae709")
 	)
 	(no_connect
 		(at 97.79 30.48)
@@ -8176,6 +8171,10 @@
 	(no_connect
 		(at 95.25 130.81)
 		(uuid "534b1b9d-1283-40f2-9bb9-5a0c9c7941b8")
+	)
+	(no_connect
+		(at 248.285 125.095)
+		(uuid "729907ab-6a21-41c1-a067-1f130b159cb8")
 	)
 	(no_connect
 		(at 110.49 128.27)
@@ -8196,6 +8195,14 @@
 	(no_connect
 		(at 170.18 117.475)
 		(uuid "edc9cb53-ebd9-433e-b935-4e4734b535ac")
+	)
+	(no_connect
+		(at 248.285 120.015)
+		(uuid "efb5e9b5-a22c-407b-819d-407d27dcb062")
+	)
+	(no_connect
+		(at 248.285 122.555)
+		(uuid "fe01d5de-118c-4e0b-91b9-b176dec7f946")
 	)
 	(wire
 		(pts
@@ -8236,6 +8243,16 @@
 			(type default)
 		)
 		(uuid "03a25f15-fb27-4561-8115-4ade20d06566")
+	)
+	(wire
+		(pts
+			(xy 63.5 82.55) (xy 77.47 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03ab1ee2-3e7a-4c21-a775-d703acf1b74d")
 	)
 	(wire
 		(pts
@@ -8319,7 +8336,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 82.55) (xy 59.69 80.01)
+			(xy 59.69 80.01) (xy 59.69 95.885)
 		)
 		(stroke
 			(width 0)
@@ -8439,16 +8456,6 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 71.12) (xy 184.785 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2beacf88-5e72-4347-851c-8d5e3b940f54")
-	)
-	(wire
-		(pts
 			(xy 224.79 73.66) (xy 223.52 73.66)
 		)
 		(stroke
@@ -8489,17 +8496,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 105.41) (xy 128.27 106.299)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ee12cdd-2a2d-4c9e-98ef-4f592322600b")
-	)
-	(wire
-		(pts
-			(xy 236.22 116.84) (xy 236.22 122.555)
+			(xy 236.22 111.76) (xy 236.22 118.11)
 		)
 		(stroke
 			(width 0)
@@ -8629,16 +8626,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 80.01) (xy 64.77 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48875013-bb1a-4a85-b219-db9b8493249a")
-	)
-	(wire
-		(pts
 			(xy 89.535 26.67) (xy 88.9 26.67)
 		)
 		(stroke
@@ -8659,23 +8646,23 @@
 	)
 	(wire
 		(pts
-			(xy 210.185 137.795) (xy 210.185 132.715)
+			(xy 198.755 117.475) (xy 198.755 137.795)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4acf19cf-4e67-4483-bd01-66bc8136e63f")
+	)
+	(wire
+		(pts
+			(xy 210.82 137.795) (xy 210.82 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4d861363-ec1a-4fe7-bce6-e860a77b7b67")
-	)
-	(wire
-		(pts
-			(xy 59.69 82.55) (xy 64.135 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ee3f8e1-339d-4202-993e-f505e07b8b91")
 	)
 	(wire
 		(pts
@@ -8799,6 +8786,16 @@
 	)
 	(wire
 		(pts
+			(xy 234.315 137.16) (xy 219.075 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72bde585-4fbf-4312-933c-a43ef79f0800")
+	)
+	(wire
+		(pts
 			(xy 189.865 88.9) (xy 189.865 91.44)
 		)
 		(stroke
@@ -8816,16 +8813,6 @@
 			(type default)
 		)
 		(uuid "73a5a663-6de3-4e3b-9a20-92fb6ddc0518")
-	)
-	(wire
-		(pts
-			(xy 59.69 83.82) (xy 59.69 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75a9a928-45c8-4514-ad2c-dfa295646394")
 	)
 	(wire
 		(pts
@@ -8869,6 +8856,16 @@
 	)
 	(wire
 		(pts
+			(xy 179.07 71.12) (xy 184.785 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81f46dd8-34be-4ee4-9da3-a1c3aca212a4")
+	)
+	(wire
+		(pts
 			(xy 128.27 95.25) (xy 148.59 95.25)
 		)
 		(stroke
@@ -8909,13 +8906,13 @@
 	)
 	(wire
 		(pts
-			(xy 74.295 82.55) (xy 77.47 82.55)
+			(xy 77.47 81.28) (xy 76.2 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8b62671a-ba16-4401-8781-366b6dea3633")
+		(uuid "8b90a58c-662d-4725-aedd-275496f50fe5")
 	)
 	(wire
 		(pts
@@ -9049,26 +9046,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 104.775) (xy 128.27 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3a5dad8-31b4-49c2-b1c7-cd5cd9fe1a10")
-	)
-	(wire
-		(pts
-			(xy 198.755 117.475) (xy 198.755 137.795)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b49fa38f-45e6-4630-b0c8-47745b572aeb")
-	)
-	(wire
-		(pts
 			(xy 187.96 117.475) (xy 187.96 120.015)
 		)
 		(stroke
@@ -9076,6 +9053,16 @@
 			(type default)
 		)
 		(uuid "b5136639-861e-4465-89c1-e75e5ecfea9b")
+	)
+	(wire
+		(pts
+			(xy 63.5 92.71) (xy 63.5 95.885)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5e61c9c-7602-4458-a2dc-bade129c6f99")
 	)
 	(wire
 		(pts
@@ -9169,6 +9156,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 82.55) (xy 77.47 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbd2a9a0-1d66-4870-b60d-01047ffba30c")
+	)
+	(wire
+		(pts
 			(xy 188.595 112.395) (xy 187.96 112.395)
 		)
 		(stroke
@@ -9219,13 +9216,13 @@
 	)
 	(wire
 		(pts
-			(xy 74.295 82.55) (xy 74.295 87.63)
+			(xy 59.69 80.01) (xy 64.77 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "da156db2-0f4b-482c-b8e2-7c21b3da56a6")
+		(uuid "dbdd078b-0974-475b-b882-1163abf06279")
 	)
 	(wire
 		(pts
@@ -9349,7 +9346,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 122.555) (xy 225.425 122.555)
+			(xy 236.22 118.11) (xy 226.06 118.11)
 		)
 		(stroke
 			(width 0)
@@ -9414,7 +9411,7 @@
 			)
 		)
 		(property "Value" "RS-RO"
-			(at 131.826 97.79 90)
+			(at 132.08 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9573,196 +9570,6 @@
 		)
 	)
 	(symbol
-		(lib_id "symbol:CRCW040243K2FKED")
-		(at 250.825 87.63 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "068312cc-54f0-46bd-a58c-d1425d0b385d")
-		(property "Reference" "R5"
-			(at 252.73 86.3599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "43.2k"
-			(at 252.73 88.8999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "footprint:R0402"
-			(at 260.985 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2076628.pdf?spm=wm.sxq.inf.ggs___wm.fly.bg.0.xh&lcsc_vid=RAAMBVUAQFdfX1FfFVFWVwFRT1YPX10DRgVXU1RVQQAxVlNeQlNZV1dVRlBfVzsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slT1ZeUFdRWQkaCgg%3D"
-			(at 250.698 89.916 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 250.825 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2076628"
-			(at 250.825 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ae3214dc-5cd0-41b4-aedc-dd128b62b2f3")
-		)
-		(pin "1"
-			(uuid "6463b22c-2377-4cda-8f0e-2036025d3bab")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "symbol:CRCW0402100KFKED")
-		(at 250.825 74.93 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "06a2bff5-f4ce-465e-b9f6-5181c3b36009")
-		(property "Reference" "R4"
-			(at 252.73 73.6599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100k"
-			(at 252.73 76.1999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "footprint:R0402"
-			(at 260.985 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/323315.html"
-			(at 250.698 77.216 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 250.825 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C481918"
-			(at 250.825 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0d12c2ac-cb0d-4218-a1d9-52929560a049")
-		)
-		(pin "2"
-			(uuid "450cfe8e-ebf4-49ff-b57d-7ee69de79092")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 198.755 137.795 0)
 		(unit 1)
@@ -9834,84 +9641,6 @@
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
 					(reference "#PWR0120")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "symbol:NET")
-		(at 128.27 107.95 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0b855871-9c8e-4dd8-8533-ab7de6405461")
-		(property "Reference" "#PWR0152"
-			(at 124.46 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ALRT"
-			(at 131.826 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 128.27 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 128.27 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 128.27 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5d68ff70-835e-4d7f-b69b-c8e356a1326c")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "#PWR0152")
 					(unit 1)
 				)
 			)
@@ -10114,6 +9843,100 @@
 		)
 	)
 	(symbol
+		(lib_id "symbol:GCM188R71H104KA57J")
+		(at 266.065 -17.78 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1483a895-dff5-4444-aeee-862053d06492")
+		(property "Reference" "C10"
+			(at 190.5 80.01 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 190.5 81.915 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "footprint:C0603"
+			(at 276.225 -17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 265.938 -15.494 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 266.065 -17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3011652"
+			(at 266.065 -17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8668cab2-853a-4d3a-8411-1c734b5cbf5b")
+		)
+		(pin "2"
+			(uuid "e85fb715-abf5-4fbc-a3c7-a43bce85dadc")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "symbol:NET")
 		(at 184.785 70.485 0)
 		(unit 1)
@@ -10186,6 +10009,83 @@
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
 					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 63.5 95.885 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "15ee6387-eb6c-4e73-a85f-501df4a03c6d")
+		(property "Reference" "#PWR039"
+			(at 63.5 102.235 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 63.5 99.695 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 95.885 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 95.885 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 63.5 95.885 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a30ee9c-baa1-4eed-92da-c6f95bc3f357")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -10424,8 +10324,8 @@
 		)
 	)
 	(symbol
-		(lib_id "symbol:HRC1206J472_HNTN")
-		(at 139.7 87.63 90)
+		(lib_id "symbol:2F01MC105X3M9D0")
+		(at 195.58 34.29 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10433,29 +10333,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "22ab6361-66e9-4a26-bebf-d8962ebda94e")
-		(property "Reference" "R8"
-			(at 142.748 88.138 90)
+		(uuid "1dfe56ea-6553-40bf-880b-50b7bb6cfb24")
+		(property "Reference" "C4"
+			(at 195.58 30.734 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "4.7k"
-			(at 143.51 86.36 90)
+		(property "Value" "1u"
+			(at 195.834 32.512 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "footprint:R1206"
-			(at 149.86 87.63 0)
+		(property "Footprint" "footprint:C0603"
+			(at 205.74 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10466,8 +10368,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/311874.html"
-			(at 139.573 89.916 0)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C54824972.html?spm=wm.fly.bg.1.xh___wm.sy.dhl.mly.13-0-3&lcsc_vid=EVULU1xWRQILAwYHFQBcV1cCE1ldUldTTgBYAV1UTlkxVlNeQVhfVFNfRFFXVDtW"
+			(at 195.453 36.576 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10479,7 +10381,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 139.7 87.63 0)
+			(at 195.58 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10489,8 +10391,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C54921644"
-			(at 139.7 87.63 0)
+		(property "LCSC" "C54824972"
+			(at 195.58 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10501,15 +10403,107 @@
 			)
 		)
 		(pin "1"
-			(uuid "4a45db4a-8826-47da-b66f-48528aa06638")
+			(uuid "a95abaf5-f906-4b82-b6da-59e96e7f458e")
 		)
 		(pin "2"
-			(uuid "e3eaea22-e251-4d0d-91a2-2454da104ab1")
+			(uuid "fd725576-b3e1-4f47-a85a-f9602be841e1")
 		)
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "R8")
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "symbol:SMQS-01B-TP")
+		(at 226.695 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1f1500ba-609a-4d73-bf98-1796f9b01b71")
+		(property "Reference" "SW3"
+			(at 226.695 121.285 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SMQS-01B-TP"
+			(at 226.695 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "footprint:SW-TH_L3.96-W9.9"
+			(at 226.695 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20230428/BECBF613F67C0CF733CC6E01F0CA4E67.pdf"
+			(at 224.409 126.873 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 226.695 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5299513"
+			(at 226.695 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "00c39f63-47a4-4f52-8056-a6c1d51faef9")
+		)
+		(pin "1"
+			(uuid "99162869-3f32-4b9d-a575-bd69ae80f379")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -10748,7 +10742,7 @@
 	)
 	(symbol
 		(lib_id "symbol:NET")
-		(at 128.27 82.55 270)
+		(at 77.47 85.09 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10758,7 +10752,7 @@
 		(dnp no)
 		(uuid "26a5e823-f328-48a7-b7af-e03c9905e24b")
 		(property "Reference" "#PWR0148"
-			(at 124.46 82.55 0)
+			(at 81.28 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10769,7 +10763,7 @@
 			)
 		)
 		(property "Value" "FLT"
-			(at 132.08 82.55 90)
+			(at 73.66 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10780,7 +10774,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 82.55 0)
+			(at 77.47 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10791,7 +10785,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 82.55 0)
+			(at 77.47 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10802,7 +10796,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 128.27 82.55 0)
+			(at 77.47 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10819,6 +10813,100 @@
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
 					(reference "#PWR0148")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "symbol:GCM188R71H104KA57J")
+		(at 92.075 41.275 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "26fc1afe-7254-4aa9-8df2-a86c19fba803")
+		(property "Reference" "C16"
+			(at 194.31 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 194.31 116.205 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "footprint:C0603"
+			(at 92.075 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 94.361 41.402 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 92.075 41.275 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3011652"
+			(at 92.075 41.275 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b3a5039-4560-43d4-85a0-18f3a7a6af45")
+		)
+		(pin "2"
+			(uuid "5966bac6-4075-4c32-bcd8-a153fae9083d")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -11076,8 +11164,8 @@
 	)
 	(symbol
 		(lib_id "symbol:SMQS-03R-TP")
-		(at 217.805 120.015 0)
-		(mirror y)
+		(at 218.44 115.57 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11087,7 +11175,7 @@
 		(dnp no)
 		(uuid "2ad0c1f0-7ec0-413f-a50c-6650859b4550")
 		(property "Reference" "SW2"
-			(at 215.9 111.76 0)
+			(at 220.98 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11098,7 +11186,7 @@
 			)
 		)
 		(property "Value" "SMQS-03R-TP"
-			(at 211.455 113.665 0)
+			(at 225.425 107.315 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11109,7 +11197,7 @@
 			)
 		)
 		(property "Footprint" "footprint:SW-TH_SMQS-03B-TP"
-			(at 217.805 130.175 0)
+			(at 218.44 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11121,7 +11209,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20230428/BECBF613F67C0CF733CC6E01F0CA4E67.pdf"
-			(at 220.091 119.888 0)
+			(at 216.154 115.697 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11133,7 +11221,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 217.805 120.015 0)
+			(at 218.44 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11144,7 +11232,7 @@
 			)
 		)
 		(property "LCSC" "C5299504"
-			(at 217.805 120.015 0)
+			(at 218.44 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11357,6 +11445,100 @@
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "symbol:GCM188R71H104KA57J")
+		(at 255.27 -25.4 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2d52165e-2244-430a-a8e8-f9d9083c8855")
+		(property "Reference" "C8"
+			(at 179.705 78.105 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 179.705 80.01 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "footprint:C0603"
+			(at 265.43 -25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 255.143 -23.114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 255.27 -25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3011652"
+			(at 255.27 -25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e3b3b8ee-7d95-45a7-a13e-4763d42f3a91")
+		)
+		(pin "2"
+			(uuid "a54f8127-3961-4190-9aef-86f0ba9c6975")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -11750,8 +11932,8 @@
 		)
 	)
 	(symbol
-		(lib_id "symbol:GRM155R71C104KA88D")
-		(at 236.855 32.385 180)
+		(lib_id "symbol:GCM188R71H104KA57J")
+		(at 350.52 -27.94 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11759,9 +11941,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "35db4172-1ad0-4bf4-9b84-132b109a396f")
-		(property "Reference" "C5"
-			(at 234.315 27.305 0)
+		(uuid "35b4ca6e-4a5d-4fdc-9c2f-6d36a8432e70")
+		(property "Reference" "C14"
+			(at 274.955 75.565 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11772,7 +11954,7 @@
 			)
 		)
 		(property "Value" "0.1u"
-			(at 234.315 29.2101 0)
+			(at 274.955 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11782,8 +11964,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "footprint:C0402"
-			(at 236.855 22.225 0)
+		(property "Footprint" "footprint:C0603"
+			(at 360.68 -27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11794,8 +11976,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/15869.html"
-			(at 239.141 32.512 0)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 350.393 -25.654 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11806,18 +11988,8 @@
 				(justify left)
 			)
 		)
-		(property "Description" "16V"
-			(at 236.855 32.385 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C71629"
-			(at 236.855 32.385 0)
+		(property "Description" ""
+			(at 350.52 -27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11827,16 +11999,121 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "afec783e-c714-4f10-8122-bbfe09f9dbd9")
+		(property "LCSC" "C3011652"
+			(at 350.52 -27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "5adf682a-edb7-444f-9112-f2330d38b101")
+			(uuid "11685c6f-a434-4831-bab8-1c77e5b53d8f")
+		)
+		(pin "2"
+			(uuid "986dcd74-873a-465d-a197-e58a4375e19e")
 		)
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "C5")
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "symbol:2F01MC105X3M9D0")
+		(at 135.89 30.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "39b6fe6f-c941-415a-92de-91819b482393")
+		(property "Reference" "C1"
+			(at 136.144 27.178 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1u"
+			(at 136.144 28.956 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "footprint:C0603"
+			(at 146.05 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C54824972.html?spm=wm.fly.bg.1.xh___wm.sy.dhl.mly.13-0-3&lcsc_vid=EVULU1xWRQILAwYHFQBcV1cCE1ldUldTTgBYAV1UTlkxVlNeQVhfVFNfRFFXVDtW"
+			(at 135.763 32.766 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 135.89 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C54824972"
+			(at 135.89 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58a45586-26c1-4c4f-bb57-645b95f867eb")
+		)
+		(pin "2"
+			(uuid "b45d4e74-4421-402c-815d-d23f02fecc0d")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -12015,192 +12292,6 @@
 		)
 	)
 	(symbol
-		(lib_id "symbol:CL1206JN10KPS")
-		(at 210.185 127.635 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3e4ca192-799d-4890-a1fd-dfdf04d06290")
-		(property "Reference" "R6"
-			(at 212.09 127 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 212.09 128.905 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "footprint:R1206"
-			(at 220.345 127.635 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/311874.html"
-			(at 210.058 129.921 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 210.185 127.635 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C50397285"
-			(at 210.185 127.635 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "77200cf7-c13c-4f14-bdf4-074b8635f6c1")
-		)
-		(pin "1"
-			(uuid "5bc79e9d-d6ec-43ba-8b00-211daf8f06ee")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "symbol:HRC1206J472_HNTN")
-		(at 238.76 78.74 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3e9735fc-41cf-466d-b234-16b15ba433b4")
-		(property "Reference" "R3"
-			(at 238.4425 73.9775 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7k"
-			(at 238.4425 75.8825 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "footprint:R1206"
-			(at 238.76 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/311874.html"
-			(at 241.046 78.867 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 238.76 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C54921644"
-			(at 238.76 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "759808aa-7eb1-42c2-9685-f5742b2d091f")
-		)
-		(pin "2"
-			(uuid "bd230038-96ce-4f98-9943-8695a79c9f77")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "symbol:NET")
 		(at 85.09 40.64 0)
 		(unit 1)
@@ -12358,7 +12449,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 210.185 137.795 0)
+		(at 210.82 137.795 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12368,7 +12459,7 @@
 		(dnp no)
 		(uuid "43444655-4a00-44f4-9011-4b85a7fb49fb")
 		(property "Reference" "#PWR066"
-			(at 210.185 144.145 0)
+			(at 210.82 144.145 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12379,7 +12470,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 210.185 142.24 0)
+			(at 210.82 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12389,7 +12480,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.185 137.795 0)
+			(at 210.82 137.795 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12400,7 +12491,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.185 137.795 0)
+			(at 210.82 137.795 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12411,7 +12502,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 210.185 137.795 0)
+			(at 210.82 137.795 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12584,6 +12675,100 @@
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
 					(reference "#PWR0137")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "symbol:GCM188R71H104KA57J")
+		(at -12.7 189.23 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "491719b7-4ac8-4f8d-8a56-58d6e8e192f2")
+		(property "Reference" "C19"
+			(at 63.5 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 63.5 85.725 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprint:C0603"
+			(at -22.86 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at -12.573 186.944 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at -12.7 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3011652"
+			(at -12.7 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bde91762-f3a9-47bb-b98a-edb63615517c")
+		)
+		(pin "2"
+			(uuid "ad257ee5-e563-4444-928e-21181a60006e")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -12844,7 +13029,7 @@
 			)
 		)
 		(property "Value" "RS-DI"
-			(at 131.826 102.87 90)
+			(at 132.08 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12977,8 +13162,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 236.22 116.84 0)
+		(lib_id "symbol:1RC0603J0103")
+		(at 210.82 123.19 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12987,9 +13172,103 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
+		(uuid "5054bdc3-ba61-4724-8fd3-658fc37b074c")
+		(property "Reference" "R6"
+			(at 212.725 121.9199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 212.725 124.4599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "footprint:R0603"
+			(at 220.98 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 210.693 125.476 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 210.82 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C54531638"
+			(at 210.82 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "041b39aa-3f6f-4e05-ada3-42320ce33d51")
+		)
+		(pin "1"
+			(uuid "c4437c92-790c-477e-ba9d-1d57145fba0a")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 236.22 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
 		(uuid "53887c3a-6617-4335-ad99-5ea21be5402e")
 		(property "Reference" "#PWR0104"
-			(at 236.22 120.65 0)
+			(at 236.22 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13000,7 +13279,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 236.22 111.76 0)
+			(at 236.22 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13010,7 +13289,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 236.22 116.84 0)
+			(at 236.22 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13021,7 +13300,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 236.22 116.84 0)
+			(at 236.22 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13032,7 +13311,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 236.22 116.84 0)
+			(at 236.22 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13055,8 +13334,8 @@
 		)
 	)
 	(symbol
-		(lib_id "symbol:CC1206X7R50V105JN")
-		(at 135.89 30.48 90)
+		(lib_id "symbol:GCM188R71H104KA57J")
+		(at 135.89 -26.67 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13064,9 +13343,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "570731fd-877d-498a-94e9-a8a8df7e7317")
-		(property "Reference" "C1"
-			(at 136.525 26.67 90)
+		(uuid "57e271a6-89bd-448b-a877-5a16776044c1")
+		(property "Reference" "C17"
+			(at 59.69 71.628 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13076,8 +13355,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1uF"
-			(at 136.525 28.575 90)
+		(property "Value" "0.1u"
+			(at 59.69 73.406 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13087,8 +13366,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "footprint:C1206"
-			(at 146.05 30.48 0)
+		(property "Footprint" "footprint:C0603"
+			(at 146.05 -26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13099,8 +13378,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/89171.html"
-			(at 135.763 32.766 0)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 135.763 -24.384 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13112,7 +13391,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 135.89 30.48 0)
+			(at 135.89 -26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13122,8 +13401,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C54157550"
-			(at 135.89 30.48 0)
+		(property "LCSC" "C3011652"
+			(at 135.89 -26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13132,110 +13411,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "b1c3878c-79bb-4a4f-b041-094aa7cfd7f4")
 		)
 		(pin "1"
-			(uuid "67c6678f-274f-429f-bc05-887b5a36ca06")
+			(uuid "7a33fa9a-cea9-4b59-8a6d-241d73c4f45e")
+		)
+		(pin "2"
+			(uuid "35c16159-bd20-4ea7-a27c-bafeea0a7e6f")
 		)
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "symbol:GRM155R71C104KA88D")
-		(at 69.215 82.55 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "57429c24-2144-428b-9435-a76f9d4e26aa")
-		(property "Reference" "C19"
-			(at 68.072 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1u"
-			(at 68.58 85.471 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "footprint:C0402"
-			(at 69.215 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/15869.html"
-			(at 71.501 82.677 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "16V"
-			(at 69.215 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C71629"
-			(at 69.215 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0d77e8d9-19c4-455f-be5e-fd694f9f770e")
-		)
-		(pin "1"
-			(uuid "1947c312-fda8-478a-b587-274efe23a4e2")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "C19")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -13243,7 +13429,7 @@
 	)
 	(symbol
 		(lib_id "symbol:NET")
-		(at 210.185 120.015 90)
+		(at 210.82 115.57 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13253,7 +13439,7 @@
 		(dnp no)
 		(uuid "590c3578-3da7-4a75-b989-c44682b0d3d0")
 		(property "Reference" "#PWR0112"
-			(at 213.995 120.015 0)
+			(at 214.63 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13264,7 +13450,7 @@
 			)
 		)
 		(property "Value" "RSRx+"
-			(at 206.375 120.015 90)
+			(at 207.01 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13275,7 +13461,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.185 120.015 0)
+			(at 210.82 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13286,7 +13472,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.185 120.015 0)
+			(at 210.82 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13297,7 +13483,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 210.185 120.015 0)
+			(at 210.82 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13553,7 +13739,7 @@
 	)
 	(symbol
 		(lib_id "symbol:NET")
-		(at 128.27 104.775 270)
+		(at 128.27 107.95 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13563,7 +13749,7 @@
 		(dnp no)
 		(uuid "5f9dd8ff-306f-48fa-96b3-fec2207733bb")
 		(property "Reference" "#PWR0129"
-			(at 124.46 104.775 0)
+			(at 124.46 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13574,7 +13760,7 @@
 			)
 		)
 		(property "Value" "RS-RE"
-			(at 131.826 104.775 90)
+			(at 132.08 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13585,7 +13771,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 104.775 0)
+			(at 128.27 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13596,7 +13782,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 104.775 0)
+			(at 128.27 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13607,7 +13793,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 128.27 104.775 0)
+			(at 128.27 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13630,8 +13816,104 @@
 		)
 	)
 	(symbol
+		(lib_id "symbol:CRCW060343K2FKEA")
+		(at 250.825 87.63 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "609421a6-a69b-4dfb-87c2-bd540701b060")
+		(property "Reference" "R5"
+			(at 252.73 86.3599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "43.2k"
+			(at 252.73 88.8999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "footprint:R0603"
+			(at 260.985 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C843954.html?spm=wm.fly.bg.0.xh&lcsc_vid=RQIMV1xVQlkLUFxfElVWVFxQTllZBQZUFlBfVVZQTlcxVlNeQVhWUVZSTlFdUzsOAxUeFF5JWBYZEEoKFBINSQcJGk4NBhADEA4cHktXRlhXSQwSGg0%3D"
+			(at 250.698 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 250.825 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C843954"
+			(at 250.825 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a11418d-23cd-414f-9bbe-fe39b4abb187")
+		)
+		(pin "2"
+			(uuid "95c739ec-f00e-4a67-ab2c-2af248307058")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "symbol:NET")
-		(at 74.295 87.63 90)
+		(at 76.2 81.28 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13641,7 +13923,7 @@
 		(dnp no)
 		(uuid "60a651b8-6756-47fe-afa3-b853f6a69d17")
 		(property "Reference" "#PWR0136"
-			(at 78.105 87.63 0)
+			(at 80.01 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13652,7 +13934,7 @@
 			)
 		)
 		(property "Value" "NRST"
-			(at 70.739 87.63 90)
+			(at 72.644 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13663,7 +13945,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.295 87.63 0)
+			(at 76.2 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13674,7 +13956,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.295 87.63 0)
+			(at 76.2 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13685,7 +13967,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 74.295 87.63 0)
+			(at 76.2 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14276,7 +14558,7 @@
 	)
 	(symbol
 		(lib_id "symbol:NET")
-		(at 77.47 107.95 90)
+		(at 128.27 100.33 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14286,7 +14568,7 @@
 		(dnp no)
 		(uuid "6f6baa20-3da5-44fc-9233-f1f87547137b")
 		(property "Reference" "#PWR0105"
-			(at 81.28 107.95 0)
+			(at 124.46 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14297,7 +14579,7 @@
 			)
 		)
 		(property "Value" "RS_SW"
-			(at 73.66 107.95 90)
+			(at 132.08 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14308,7 +14590,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 107.95 0)
+			(at 128.27 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14319,7 +14601,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 107.95 0)
+			(at 128.27 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14330,7 +14612,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 77.47 107.95 0)
+			(at 128.27 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14354,7 +14636,7 @@
 	)
 	(symbol
 		(lib_id "symbol:NET")
-		(at 225.425 135.255 270)
+		(at 234.315 137.16 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14364,7 +14646,7 @@
 		(dnp no)
 		(uuid "7574d857-e4a6-4690-8352-83072dcba870")
 		(property "Reference" "#PWR0111"
-			(at 221.615 135.255 0)
+			(at 230.505 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14375,7 +14657,7 @@
 			)
 		)
 		(property "Value" "RSRx-"
-			(at 229.235 135.255 90)
+			(at 238.125 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14386,7 +14668,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 225.425 135.255 0)
+			(at 234.315 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14397,7 +14679,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 225.425 135.255 0)
+			(at 234.315 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14408,7 +14690,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 225.425 135.255 0)
+			(at 234.315 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14773,6 +15055,98 @@
 		)
 	)
 	(symbol
+		(lib_id "symbol:AC0603FR-7W4K7L")
+		(at 148.59 87.63 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "78d17aef-491f-475e-9932-abd3bdfcb148")
+		(property "Reference" "R9"
+			(at 152.0825 86.6775 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 152.0825 88.5825 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "footprint:R0603"
+			(at 138.43 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 148.717 85.344 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 148.59 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5936495"
+			(at 148.59 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f7d1f104-a96e-407c-b02f-8bd666de3fc3")
+		)
+		(pin "1"
+			(uuid "3231ffb1-07b7-4f77-b197-c119b3a2297d")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+24V")
 		(at 213.36 26.67 0)
 		(unit 1)
@@ -15007,7 +15381,7 @@
 	)
 	(symbol
 		(lib_id "symbol:NET")
-		(at 128.27 100.33 270)
+		(at 77.47 107.95 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15017,7 +15391,7 @@
 		(dnp no)
 		(uuid "8062d978-92b6-4eb1-a0a3-2b1385211a90")
 		(property "Reference" "#PWR0151"
-			(at 124.46 100.33 0)
+			(at 81.28 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15028,7 +15402,7 @@
 			)
 		)
 		(property "Value" "DO_EN"
-			(at 131.826 100.33 90)
+			(at 73.914 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15039,7 +15413,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 100.33 0)
+			(at 77.47 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15050,7 +15424,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 100.33 0)
+			(at 77.47 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15061,7 +15435,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 128.27 100.33 0)
+			(at 77.47 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15078,100 +15452,6 @@
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
 					(reference "#PWR0151")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "symbol:CC1206X7R50V105JN")
-		(at 195.58 34.29 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "81b5044f-bec4-4b9b-b62e-37a1b2d4cc39")
-		(property "Reference" "C4"
-			(at 191.77 30.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1uF"
-			(at 191.77 32.385 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "footprint:C1206"
-			(at 205.74 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/89171.html"
-			(at 195.453 36.576 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 195.58 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C54157550"
-			(at 195.58 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ee6d515c-b1a9-4e8d-a409-17c9ac2ca2bc")
-		)
-		(pin "1"
-			(uuid "3187fdb5-1542-47c3-87b8-4f407a60ed95")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -15334,6 +15614,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 246.38 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8514c74f-16a3-4e55-83b4-8812b887cd5d")
+		(property "Reference" "#PWR0153"
+			(at 246.38 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 246.38 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 246.38 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc71477a-c304-4edd-b241-9203998517b2")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "#PWR0153")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "symbol:NET")
 		(at 148.59 95.25 270)
 		(unit 1)
@@ -15413,7 +15770,7 @@
 	)
 	(symbol
 		(lib_id "symbol:NET")
-		(at 128.27 106.299 270)
+		(at 128.27 105.41 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15423,7 +15780,7 @@
 		(dnp no)
 		(uuid "889c99c3-58c6-4286-b313-7e3d279728e1")
 		(property "Reference" "#PWR0127"
-			(at 124.46 106.299 0)
+			(at 124.46 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15434,7 +15791,7 @@
 			)
 		)
 		(property "Value" "RS-DE"
-			(at 131.826 106.299 90)
+			(at 132.08 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15445,7 +15802,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 106.299 0)
+			(at 128.27 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15456,7 +15813,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 106.299 0)
+			(at 128.27 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15467,7 +15824,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 128.27 106.299 0)
+			(at 128.27 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15646,98 +16003,6 @@
 		)
 	)
 	(symbol
-		(lib_id "symbol:TCC1206X7R224K500DTS")
-		(at 166.37 46.482 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8e846b3a-f6a3-48bd-a436-2bd33ffaa4ab")
-		(property "Reference" "C2"
-			(at 170.688 43.434 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "220nF"
-			(at 170.688 45.212 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "footprint:C1206"
-			(at 166.37 56.642 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/89171.html"
-			(at 164.084 46.355 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 166.37 46.482 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C48986190"
-			(at 166.37 46.482 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "755b23de-5a97-49a0-8511-9913741c3a04")
-		)
-		(pin "2"
-			(uuid "3d4d9aaf-ba16-4a3f-9332-f9110a2e9c36")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "symbol:PZ127V-12-14-H10-0680")
 		(at 102.87 128.27 0)
 		(unit 1)
@@ -15860,99 +16125,6 @@
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
 					(reference "CN8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "symbol:GRM155R71C104KA88D")
-		(at 189.865 83.82 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9582bc97-0049-49bf-9343-7cdbd9d0e872")
-		(property "Reference" "C10"
-			(at 190.5 85.725 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0.1u"
-			(at 190.5 87.6301 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "footprint:C0402"
-			(at 200.025 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/15869.html"
-			(at 189.738 86.106 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "16V"
-			(at 189.865 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C71629"
-			(at 189.865 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "25f3a40e-92a3-40bb-9d25-92d5d83f36d7")
-		)
-		(pin "1"
-			(uuid "e798f361-710c-48f9-9d7d-7bb8cca04c12")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -16293,8 +16465,8 @@
 		)
 	)
 	(symbol
-		(lib_id "symbol:HRC1206J472_HNTN")
-		(at 148.59 87.63 90)
+		(lib_id "symbol:GCM188R71H104KA57J")
+		(at 135.255 -43.815 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16302,29 +16474,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9ca27bfd-7216-414b-944b-30486230c15d")
-		(property "Reference" "R9"
-			(at 152.4 88.265 90)
+		(uuid "987fe409-8790-4f39-8b25-5d56989b660c")
+		(property "Reference" "C5"
+			(at 234.95 27.305 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "4.7k"
-			(at 152.4 86.36 90)
+		(property "Value" "0.1u"
+			(at 234.95 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "footprint:R1206"
-			(at 158.75 87.63 0)
+		(property "Footprint" "footprint:C0603"
+			(at 135.255 -53.975 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16335,8 +16509,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/311874.html"
-			(at 148.463 89.916 0)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 137.541 -43.688 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16348,7 +16522,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 148.59 87.63 0)
+			(at 135.255 -43.815 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16358,8 +16532,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C54921644"
-			(at 148.59 87.63 0)
+		(property "LCSC" "C3011652"
+			(at 135.255 -43.815 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16370,15 +16544,110 @@
 			)
 		)
 		(pin "1"
-			(uuid "efdec1cb-c472-4fab-8f24-870e3b7400cc")
+			(uuid "67081cd7-07b1-47a0-a17a-bf511ca09e5d")
 		)
 		(pin "2"
-			(uuid "a6ba54e7-495a-450c-8849-69199d08aa3a")
+			(uuid "ae143d90-5160-4ec5-bf40-f37287a750eb")
 		)
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "R9")
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "symbol:CRCW0603100KFKEC")
+		(at 250.825 74.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "98887b80-628a-4b0e-a9bf-72a6d088e0ff")
+		(property "Reference" "R4"
+			(at 252.73 73.6599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100k"
+			(at 252.73 76.1999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "footprint:R0603"
+			(at 260.985 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5369222.html?spm=wm.fly.bg.0.xh___wm.sy.dhl.mly.13-6-1&lcsc_vid=RQIMV1xVQlkLUFxfElVWVFxQTllZBQZUFlBfVVZQTlcxVlNeQVhWUlZfR1BdVTsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slQlVXVVVQQ1VADxALGw%3D%3D"
+			(at 250.698 77.216 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 250.825 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5369222"
+			(at 250.825 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2a57d8c4-197c-453e-86d4-0f8f90dc3c25")
+		)
+		(pin "2"
+			(uuid "f135f3d1-923f-4bcf-9e2d-7c8a5ae961ed")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -16463,8 +16732,100 @@
 		)
 	)
 	(symbol
+		(lib_id "symbol:CGA0603X7R224K500JT")
+		(at 166.37 46.482 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9eb81a0f-2db7-46ee-965c-3a879c53101c")
+		(property "Reference" "C2"
+			(at 168.656 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220n"
+			(at 169.926 44.958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "footprint:C0603"
+			(at 166.37 56.642 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 164.084 46.355 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 166.37 46.482 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6119835"
+			(at 166.37 46.482 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a6baaad0-0b14-4199-b5d7-413d2d6fcb35")
+		)
+		(pin "2"
+			(uuid "b33d0f30-6408-40c7-a92a-aadaf43acd0d")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "symbol:NET")
-		(at 210.185 122.555 90)
+		(at 210.82 118.11 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16474,7 +16835,7 @@
 		(dnp no)
 		(uuid "a15161c9-adc1-4433-9423-b08a527b458c")
 		(property "Reference" "#PWR0103"
-			(at 213.995 122.555 0)
+			(at 214.63 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16485,7 +16846,7 @@
 			)
 		)
 		(property "Value" "RS_SW"
-			(at 206.375 122.555 90)
+			(at 207.01 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16496,7 +16857,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.185 122.555 0)
+			(at 210.82 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16507,7 +16868,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.185 122.555 0)
+			(at 210.82 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16518,7 +16879,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 210.185 122.555 0)
+			(at 210.82 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16535,99 +16896,6 @@
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
 					(reference "#PWR0103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "symbol:GRM155R71C104KA88D")
-		(at 193.675 117.475 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a167b534-44ae-438a-8d42-02c7eeb2c508")
-		(property "Reference" "C16"
-			(at 194.31 113.6649 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1u"
-			(at 194.31 115.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "footprint:C0402"
-			(at 193.675 127.635 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/15869.html"
-			(at 191.389 117.348 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "16V"
-			(at 193.675 117.475 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C71629"
-			(at 193.675 117.475 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7bd025ea-8489-4d80-84f5-b869861fd024")
-		)
-		(pin "1"
-			(uuid "aa5eab4b-cfe0-4d01-b655-dc402160629a")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -17190,6 +17458,100 @@
 		)
 	)
 	(symbol
+		(lib_id "symbol:TCC0603X7R105K250CT")
+		(at 195.58 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac6e9662-ce9e-48c0-a45d-bfa5830f7d8c")
+		(property "Reference" "C28"
+			(at 196.215 85.725 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1u"
+			(at 196.215 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprint:C0603"
+			(at 195.58 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 193.294 83.693 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 195.58 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C380328"
+			(at 195.58 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da21b391-410b-450f-b332-20e9818561eb")
+		)
+		(pin "2"
+			(uuid "6d7f29b7-c668-4128-ac67-08a9ace5fa83")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "C28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "symbol:SMBJ58A_C157526")
 		(at 124.46 26.67 270)
 		(unit 1)
@@ -17484,180 +17846,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+24V")
-		(at 246.38 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b57c6976-143e-4082-8e3d-c47a47431e0f")
-		(property "Reference" "#PWR057"
-			(at 246.38 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+24V"
-			(at 246.38 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 246.38 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 246.38 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 246.38 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d0fb5cf2-77cb-4e25-990d-26da28a04aa2")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "#PWR057")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "symbol:CL1206JN10KPS")
-		(at 276.225 32.385 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b5d40e1c-4de1-45cc-98c7-99d71044f0a5")
-		(property "Reference" "R2"
-			(at 278.13 31.75 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 278.13 33.655 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "footprint:R1206"
-			(at 286.385 32.385 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/311874.html"
-			(at 276.098 34.671 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 276.225 32.385 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C50397285"
-			(at 276.225 32.385 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "be43cef9-0351-4543-b1f2-748b25488839")
-		)
-		(pin "1"
-			(uuid "d3f49787-9b52-4e11-9b7c-cea8f2fbfd85")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "symbol:NET")
-		(at 225.425 125.095 270)
+		(at 234.315 127 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17667,7 +17857,7 @@
 		(dnp no)
 		(uuid "b5f34939-5051-4d4c-bde0-48c7a536f53a")
 		(property "Reference" "#PWR0110"
-			(at 221.615 125.095 0)
+			(at 230.505 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17678,7 +17868,7 @@
 			)
 		)
 		(property "Value" "RSRx+"
-			(at 229.235 125.095 90)
+			(at 238.125 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17689,7 +17879,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 225.425 125.095 0)
+			(at 234.315 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17700,7 +17890,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 225.425 125.095 0)
+			(at 234.315 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17711,7 +17901,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 225.425 125.095 0)
+			(at 234.315 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17968,8 +18158,8 @@
 		)
 	)
 	(symbol
-		(lib_id "symbol:C0603C105K8PACTU")
-		(at 195.58 83.82 90)
+		(lib_id "symbol:AC0603FR-7W4K7L")
+		(at 139.7 87.63 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17977,31 +18167,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "be5709e8-2226-4948-9d0e-e5261970c0ad")
-		(property "Reference" "C11"
-			(at 196.215 85.471 90)
+		(uuid "bf1df13a-2be2-4d75-a316-456bfc1712dd")
+		(property "Reference" "R8"
+			(at 143.1925 86.6775 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "1u"
-			(at 196.342 87.1221 90)
+		(property "Value" "4.7k"
+			(at 143.1925 88.5825 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "footprint:C0603"
-			(at 205.74 83.82 0)
+		(property "Footprint" "footprint:R0603"
+			(at 129.54 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18012,8 +18200,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/362304.html"
-			(at 195.453 86.106 0)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 139.827 85.344 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18024,18 +18212,8 @@
 				(justify left)
 			)
 		)
-		(property "Description" "KEMET"
-			(at 195.58 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C696361"
-			(at 195.58 83.82 0)
+		(property "Description" ""
+			(at 139.7 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18045,16 +18223,27 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "b6885989-9912-462c-b913-ad7b22e4fd6c")
+		(property "LCSC" "C5936495"
+			(at 139.7 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
-			(uuid "aaae4b5f-ac54-471b-a9cb-f8b84c905b1e")
+			(uuid "7c1f6327-32b1-41fa-840b-cb2aeaa8f164")
+		)
+		(pin "1"
+			(uuid "c7d8200d-6fe4-4296-a5cd-46aa67427846")
 		)
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "C11")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -18368,6 +18557,100 @@
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
 					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "symbol:GCM188R71H104KA57J")
+		(at 260.985 -25.4 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca168812-6786-4c8f-89b2-aeffe5fa50f9")
+		(property "Reference" "C9"
+			(at 185.42 78.105 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 185.42 80.01 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "footprint:C0603"
+			(at 271.145 -25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 260.858 -23.114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 260.985 -25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3011652"
+			(at 260.985 -25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb32d372-6295-40ef-99e8-d7c908c7638d")
+		)
+		(pin "2"
+			(uuid "9958720e-e9fa-47a1-90f3-3b6fb1855d43")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -18794,99 +19077,6 @@
 		)
 	)
 	(symbol
-		(lib_id "symbol:GCJ188R72A104KA01D")
-		(at 274.32 73.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ce9d9b39-a6c5-4689-ac12-55a251cd4972")
-		(property "Reference" "C14"
-			(at 274.955 75.565 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1u"
-			(at 275.082 77.343 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "footprint:C0603"
-			(at 274.32 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/362304.html"
-			(at 272.034 73.533 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "100V"
-			(at 274.32 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C161117"
-			(at 274.32 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f07f8254-311d-46a3-9dc8-3c84d96faccd")
-		)
-		(pin "1"
-			(uuid "d61775de-bdf6-4d98-b614-01c82bf8b811")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "symbol:RC01133")
 		(at 258.445 125.095 270)
 		(unit 1)
@@ -19177,7 +19367,7 @@
 	)
 	(symbol
 		(lib_id "symbol:NET")
-		(at 225.425 117.475 270)
+		(at 226.06 113.03 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19187,7 +19377,7 @@
 		(dnp no)
 		(uuid "d14da0d4-7de6-4588-8544-5ea7955cc4ac")
 		(property "Reference" "#PWR0114"
-			(at 221.615 117.475 0)
+			(at 222.25 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19198,7 +19388,7 @@
 			)
 		)
 		(property "Value" "RSTx-"
-			(at 229.235 117.475 90)
+			(at 229.87 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19209,7 +19399,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 225.425 117.475 0)
+			(at 226.06 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19220,7 +19410,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 225.425 117.475 0)
+			(at 226.06 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19231,7 +19421,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 225.425 117.475 0)
+			(at 226.06 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19487,6 +19677,100 @@
 		)
 	)
 	(symbol
+		(lib_id "symbol:CRCW0603120RFKEA")
+		(at 238.76 78.74 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d6845400-4871-4f29-a1f1-2e0d9f31c39c")
+		(property "Reference" "R3"
+			(at 236.474 74.549 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "120R"
+			(at 236.474 76.454 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "footprint:R0603"
+			(at 238.76 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 241.046 78.867 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C844736"
+			(at 238.76 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a13d9e5-a9ae-4ccc-99dd-e048ffa66ef9")
+		)
+		(pin "2"
+			(uuid "43a6972d-5498-4cca-bbed-bb525985492b")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "symbol:NET")
 		(at 170.18 120.015 90)
 		(unit 1)
@@ -19565,6 +19849,101 @@
 		)
 	)
 	(symbol
+		(lib_id "symbol:1RC0603J0103")
+		(at 276.225 32.385 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d732f269-2c85-4bea-bfb8-44efd190ef0f")
+		(property "Reference" "R2"
+			(at 278.13 31.1149 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 278.13 33.6549 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "footprint:R0603"
+			(at 286.385 32.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 276.098 34.671 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 276.225 32.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C54531638"
+			(at 276.225 32.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "827fd342-89f6-4e6e-8a37-25d9a36004e8")
+		)
+		(pin "1"
+			(uuid "b88c4535-2a9d-481a-b58c-fcb274e64cb7")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "symbol:XL-3216SURC")
 		(at 228.6 78.74 0)
 		(unit 1)
@@ -19585,8 +19964,8 @@
 				)
 			)
 		)
-		(property "Value" "RED"
-			(at 231.775 77.47 0)
+		(property "Value" "RE"
+			(at 232.41 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20652,194 +21031,8 @@
 		)
 	)
 	(symbol
-		(lib_id "symbol:GCJ188R72A104KA01D")
-		(at 184.785 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e86697b4-9eee-4a74-b23e-ee49fc44c358")
-		(property "Reference" "C9"
-			(at 185.42 78.105 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1u"
-			(at 185.547 79.883 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "footprint:C0603"
-			(at 184.785 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/362304.html"
-			(at 182.499 76.073 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "100V"
-			(at 184.785 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C161117"
-			(at 184.785 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5cf8502e-b5d0-4b41-ba3c-8781f5a2da45")
-		)
-		(pin "1"
-			(uuid "6af43e3d-8101-476e-9d39-9ef8cfe9f85e")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "C9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "symbol:GRM155R71C104KA88D")
-		(at 59.69 74.93 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e9654e34-e21c-4ec8-a0e9-f3a63e70500c")
-		(property "Reference" "C17"
-			(at 60.071 71.628 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0.1u"
-			(at 60.071 73.279 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "footprint:C0402"
-			(at 69.85 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/15869.html"
-			(at 59.563 77.216 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "16V"
-			(at 59.69 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C71629"
-			(at 59.69 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c7f8285e-f3b3-4a54-8929-8cdf6a9cfcf0")
-		)
-		(pin "1"
-			(uuid "7c7605b0-a209-402e-b768-b56ebeb9bf6d")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "C17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 59.69 83.82 0)
+		(at 59.69 95.885 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20849,7 +21042,7 @@
 		(dnp no)
 		(uuid "ea91993d-f6ef-4665-9283-adbd7e059119")
 		(property "Reference" "#PWR030"
-			(at 59.69 90.17 0)
+			(at 59.69 102.235 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20860,7 +21053,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 59.69 87.63 0)
+			(at 59.69 99.695 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20870,7 +21063,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 83.82 0)
+			(at 59.69 95.885 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20881,7 +21074,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 83.82 0)
+			(at 59.69 95.885 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20892,7 +21085,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 59.69 83.82 0)
+			(at 59.69 95.885 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21072,7 +21265,7 @@
 	)
 	(symbol
 		(lib_id "symbol:NET")
-		(at 225.425 120.015 270)
+		(at 226.06 115.57 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21082,7 +21275,7 @@
 		(dnp no)
 		(uuid "ec40c602-bfd3-4688-8005-5d7c86d8144f")
 		(property "Reference" "#PWR0115"
-			(at 221.615 120.015 0)
+			(at 222.25 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21093,7 +21286,7 @@
 			)
 		)
 		(property "Value" "RSTx+"
-			(at 229.235 120.015 90)
+			(at 229.87 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21104,7 +21297,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 225.425 120.015 0)
+			(at 226.06 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21115,7 +21308,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 225.425 120.015 0)
+			(at 226.06 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21126,7 +21319,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 225.425 120.015 0)
+			(at 226.06 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21143,6 +21336,100 @@
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
 					(reference "#PWR0115")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "symbol:CRCW0603120RFKEA")
+		(at 219.075 132.08 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eeb2fcc2-5f6a-4201-8a79-d746ec74f2c4")
+		(property "Reference" "R7"
+			(at 220.345 131.445 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "120R"
+			(at 220.345 133.35 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "footprint:R0603"
+			(at 229.235 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 218.948 134.366 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 219.075 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C844736"
+			(at 219.075 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3d3e9123-a975-4079-9dcd-8a93cb76fe7b")
+		)
+		(pin "2"
+			(uuid "ea6cdcc5-5f53-40db-843f-4aa29f7f0deb")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -21461,103 +21748,8 @@
 		)
 	)
 	(symbol
-		(lib_id "symbol:ARG06FTC1200")
-		(at 225.425 130.175 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f90fbc7d-36f1-44f4-b8ef-6f52de333ffc")
-		(property "Reference" "R7"
-			(at 227.33 128.9049 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "120R"
-			(at 227.33 131.4449 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "footprint:R1206"
-			(at 235.585 130.175 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/311874.html"
-			(at 225.298 132.461 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 225.425 130.175 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C294122"
-			(at 225.425 130.175 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "15c8ca89-d04a-44b2-9990-a1f69939c438")
-		)
-		(pin "1"
-			(uuid "4f2c59be-08c4-4f2d-9760-845dc0f61876")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "symbol:NET")
-		(at 210.185 117.475 90)
+		(at 77.47 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21565,9 +21757,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "fa02fc68-eb67-4971-b3cc-dbf6dcaaefdc")
-		(property "Reference" "#PWR0113"
-			(at 213.995 117.475 0)
+		(uuid "f9e7d0fd-02f0-4d10-9fb3-c36167224247")
+		(property "Reference" "#PWR0162"
+			(at 81.28 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21577,8 +21769,8 @@
 				)
 			)
 		)
-		(property "Value" "RSRx-"
-			(at 206.375 117.475 90)
+		(property "Value" "ALRT"
+			(at 73.914 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21589,7 +21781,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.185 117.475 0)
+			(at 77.47 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21600,7 +21792,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.185 117.475 0)
+			(at 77.47 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21611,7 +21803,85 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 210.185 117.475 0)
+			(at 77.47 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3494050-d39c-42ab-831d-f5ef7da54329")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
+					(reference "#PWR0162")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "symbol:NET")
+		(at 210.82 113.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fa02fc68-eb67-4971-b3cc-dbf6dcaaefdc")
+		(property "Reference" "#PWR0113"
+			(at 214.63 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RSRx-"
+			(at 207.01 113.03 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.82 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V0\""
+			(at 210.82 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21628,99 +21898,6 @@
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
 					(reference "#PWR0113")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "symbol:GCJ188R72A104KA01D")
-		(at 179.07 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "faf4a595-1ce0-45c9-8fa9-9ac807402b4a")
-		(property "Reference" "C8"
-			(at 179.705 78.105 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1u"
-			(at 179.578 79.883 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "footprint:C0603"
-			(at 179.07 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/362304.html"
-			(at 176.784 76.073 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "100V"
-			(at 179.07 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C161117"
-			(at 179.07 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8ffa3947-7dd2-464d-ba77-c31c4d942e06")
-		)
-		(pin "1"
-			(uuid "5b199507-4acd-455f-a450-725effb7f320")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87"
-					(reference "C8")
 					(unit 1)
 				)
 			)
