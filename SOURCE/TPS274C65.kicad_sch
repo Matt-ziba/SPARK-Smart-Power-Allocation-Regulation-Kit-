@@ -892,6 +892,146 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "symbol:FRC0603F82R0TS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "FRC0603F82R0TS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "footprint:R0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C2907073"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C2907073"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FRC0603F82R0TS_0_1"
+				(rectangle
+					(start -2.54 1.27)
+					(end 2.54 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "symbol:GCM188R71H104KA57J"
 			(pin_numbers
 				(hide yes)
@@ -1404,146 +1544,6 @@
 				)
 				(pin input line
 					(at 3.81 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "symbol:HP05W3J0820T5E"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "HP05W3J0820T5E"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "footprint:R0805"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://item.szlcsc.com/142685.html"
-				(at -2.286 0.127 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C5140196"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "C2759220"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "HP05W3J0820T5E_0_1"
-				(rectangle
-					(start -2.54 1.27)
-					(end 2.54 -1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin unspecified line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 5.08 0 180)
 					(length 2.54)
 					(name "2"
 						(effects
@@ -5806,7 +5806,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02148b39-cfe9-4eb1-a026-bdf4703bc1ac")
-		(property "Reference" "D16"
+		(property "Reference" "D25"
 			(at 80.137 102.616 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5817,7 +5817,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "RE"
+		(property "Value" "RED"
 			(at 80.137 104.394 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5883,7 +5883,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "D16")
+					(reference "D25")
 					(unit 1)
 				)
 			)
@@ -5977,7 +5977,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "077827b6-d350-4917-8528-c26eb4eb182b")
-		(property "Reference" "C31"
+		(property "Reference" "C30"
 			(at 214.63 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6054,7 +6054,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "C31")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -6150,7 +6150,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ca9aa47-2ea2-4162-a5e3-ffa3dc8d94a6")
-		(property "Reference" "CN4"
+		(property "Reference" "CN3"
 			(at 243.84 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6207,6 +6207,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 236.855 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "da79b1fa-2e74-45f3-bccf-31b2ffdaf429")
 		)
@@ -6216,7 +6227,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "CN4")
+					(reference "CN3")
 					(unit 1)
 				)
 			)
@@ -6310,7 +6321,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f3fb2ea-ccde-4e25-9395-725a811f2fed")
-		(property "Reference" "Q3"
+		(property "Reference" "Q2"
 			(at 183.515 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6411,7 +6422,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "Q3")
+					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -6506,7 +6517,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bb6af1c-88d1-4bf4-916a-f80097ab3569")
-		(property "Reference" "Q2"
+		(property "Reference" "Q4"
 			(at 183.515 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6607,7 +6618,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "Q2")
+					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -6781,7 +6792,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "264c4432-b05c-4c26-8cab-1c8af4e33ea4")
-		(property "Reference" "C27"
+		(property "Reference" "C18"
 			(at 167.513 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6857,7 +6868,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "C27")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -6952,7 +6963,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a069fb3-04dc-4024-a070-13e51cbfcd22")
-		(property "Reference" "D8"
+		(property "Reference" "D17"
 			(at 224.79 122.555 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7029,7 +7040,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "D8")
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -7124,7 +7135,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "33dddfd3-f0e5-465e-830e-8399a7aa0734")
-		(property "Reference" "C22"
+		(property "Reference" "C24"
 			(at 158.75 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7201,7 +7212,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "C22")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -7218,7 +7229,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34246e05-2592-4686-975f-7572cd91ab7e")
-		(property "Reference" "C21"
+		(property "Reference" "C25"
 			(at 151.13 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7295,7 +7306,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "C21")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -7313,7 +7324,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3583eec0-fdf7-4e23-aa83-7c39415decb6")
-		(property "Reference" "D6"
+		(property "Reference" "D14"
 			(at 224.79 79.375 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7390,7 +7401,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "D6")
+					(reference "D14")
 					(unit 1)
 				)
 			)
@@ -7407,7 +7418,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39611d6c-1002-439c-97ef-0e8b840d4ccb")
-		(property "Reference" "D9"
+		(property "Reference" "D18"
 			(at 80.137 88.138 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7418,7 +7429,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "GR"
+		(property "Value" "GRE"
 			(at 80.137 89.662 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7484,7 +7495,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "D9")
+					(reference "D18")
 					(unit 1)
 				)
 			)
@@ -7809,7 +7820,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "44b4becd-34c1-47bc-b1db-4f19b40f0e32")
-		(property "Reference" "R13"
+		(property "Reference" "R23"
 			(at 98.425 125.095 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7886,7 +7897,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "R13")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -7981,7 +7992,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48d13e6d-ce39-4273-b961-15c6ac2a26d0")
-		(property "Reference" "C11"
+		(property "Reference" "C22"
 			(at 109.22 124.4599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8058,7 +8069,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "C11")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -8325,7 +8336,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e05cf23-0214-4fe3-bf13-92db3c8d33c4")
-		(property "Reference" "D12"
+		(property "Reference" "D24"
 			(at 71.247 88.138 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8336,7 +8347,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "GR"
+		(property "Value" "GRE"
 			(at 71.247 89.916 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8402,7 +8413,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "D12")
+					(reference "D24")
 					(unit 1)
 				)
 			)
@@ -8498,7 +8509,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "53ed9709-bc23-4513-ba88-5f79ea4618cb")
-		(property "Reference" "R11"
+		(property "Reference" "R15"
 			(at 99.06 68.5799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8575,7 +8586,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "R11")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -8592,7 +8603,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "580d69d5-bae9-430e-b4cb-938b767bcb57")
-		(property "Reference" "D14"
+		(property "Reference" "D21"
 			(at 57.912 102.616 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8603,7 +8614,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "RE"
+		(property "Value" "RED"
 			(at 57.912 104.394 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8669,7 +8680,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "D14")
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -8686,7 +8697,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e2ca016-73f9-4b57-aa24-6cfdd1a87e3a")
-		(property "Reference" "C26"
+		(property "Reference" "C19"
 			(at 160.655 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8763,7 +8774,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "C26")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -8857,7 +8868,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6012db8f-2e01-4d65-8c78-293f27a95b82")
-		(property "Reference" "D15"
+		(property "Reference" "D23"
 			(at 85.852 102.616 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8868,7 +8879,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RE"
+		(property "Value" "RED"
 			(at 85.852 104.394 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8934,7 +8945,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "D15")
+					(reference "D23")
 					(unit 1)
 				)
 			)
@@ -8952,7 +8963,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "609f479d-8b3f-453a-890d-3fee397b90b3")
-		(property "Reference" "CN7"
+		(property "Reference" "CN6"
 			(at 245.11 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9009,6 +9020,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 238.125 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "93135bb0-7ef9-4f76-a4b5-a72899357810")
 		)
@@ -9018,7 +9040,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "CN7")
+					(reference "CN6")
 					(unit 1)
 				)
 			)
@@ -9113,7 +9135,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "64fd7f89-39b4-4678-8585-de8a2ecf1d01")
-		(property "Reference" "D11"
+		(property "Reference" "D22"
 			(at 65.405 88.138 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9124,7 +9146,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "GR"
+		(property "Value" "GRE"
 			(at 65.405 89.662 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9190,7 +9212,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "D11")
+					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -9285,7 +9307,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6818186f-354f-4db8-b7bf-b7fb5190359f")
-		(property "Reference" "D7"
+		(property "Reference" "D16"
 			(at 224.79 100.965 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9362,7 +9384,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "D7")
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -9380,7 +9402,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6f8687d5-9205-4be4-9efc-788e4e60ac3e")
-		(property "Reference" "U6"
+		(property "Reference" "U5"
 			(at 136.525 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9572,7 +9594,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "U6")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -9600,7 +9622,7 @@
 				)
 			)
 		)
-		(property "Value" "SDO"
+		(property "Value" "MISO"
 			(at 118.745 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9667,7 +9689,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "714a0b6c-f073-4b82-acbb-543098400172")
-		(property "Reference" "C25"
+		(property "Reference" "C20"
 			(at 153.67 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9744,7 +9766,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "C25")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -9840,7 +9862,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "785d8dc8-5449-42f9-bc85-f446c3a43378")
-		(property "Reference" "D5"
+		(property "Reference" "D15"
 			(at 224.79 57.785 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9917,7 +9939,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "D5")
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -10011,7 +10033,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "80b0334b-c3dd-4b0a-9ea2-d4fefd725735")
-		(property "Reference" "Q5"
+		(property "Reference" "Q3"
 			(at 183.515 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10112,7 +10134,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "Q5")
+					(reference "Q3")
 					(unit 1)
 				)
 			)
@@ -10362,7 +10384,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "904464c7-f080-4d31-bfea-64a4c7ae81cc")
-		(property "Reference" "C24"
+		(property "Reference" "C21"
 			(at 173.355 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10439,7 +10461,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "C24")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -10767,7 +10789,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a1b2f32f-6e27-4510-9165-07eee5abbe76")
-		(property "Reference" "CN5"
+		(property "Reference" "CN4"
 			(at 243.84 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10824,6 +10846,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 236.855 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bde25867-cbac-4310-bc94-17620ca0df95")
 		)
@@ -10833,99 +10866,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "CN5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "symbol:HP05W3J0820T5E")
-		(at 117.475 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a34cbb3a-acfb-4824-a900-d31080d8ef09")
-		(property "Reference" "R15"
-			(at 117.475 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "82R"
-			(at 117.475 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "footprint:R0805"
-			(at 117.475 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/142685.html"
-			(at 115.189 90.043 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 117.475 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C5140196"
-			(at 117.475 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d3c60cf8-8727-49cd-8bbb-ea7c74f39f9e")
-		)
-		(pin "1"
-			(uuid "4a2c2135-dcd1-4dab-b549-8df847e10540")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "R15")
+					(reference "CN4")
 					(unit 1)
 				)
 			)
@@ -11159,98 +11100,6 @@
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
 					(reference "#PWR026")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "symbol:HP05W3J0820T5E")
-		(at 117.475 82.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "adc404da-5d64-4e07-b792-c2687da89119")
-		(property "Reference" "R16"
-			(at 117.475 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "82R"
-			(at 117.475 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "footprint:R0805"
-			(at 117.475 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/142685.html"
-			(at 115.189 82.423 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 117.475 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C5140196"
-			(at 117.475 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "23d1ca68-17bb-43f8-a9a2-f4986a43aa06")
-		)
-		(pin "1"
-			(uuid "1c511a01-124e-4260-a847-ea637e6f595d")
-		)
-		(instances
-			(project "SPARK (Smart Power Allocation & Regulation Kit)"
-				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -11595,7 +11444,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bd49d7ac-66fb-40d0-92f6-073d9f061d5a")
-		(property "Reference" "D13"
+		(property "Reference" "D19"
 			(at 63.627 102.616 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11606,7 +11455,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RE"
+		(property "Value" "RED"
 			(at 63.627 104.394 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11672,7 +11521,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "D13")
+					(reference "D19")
 					(unit 1)
 				)
 			)
@@ -11689,7 +11538,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be24a447-3dee-43a9-a41f-2422214f590b")
-		(property "Reference" "C32"
+		(property "Reference" "C31"
 			(at 214.63 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11766,7 +11615,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "C32")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -12094,7 +11943,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce49c4a0-1e86-4d84-90aa-a43618cbea7f")
-		(property "Reference" "D10"
+		(property "Reference" "D20"
 			(at 85.979 88.138 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12105,7 +11954,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "GR"
+		(property "Value" "GRE"
 			(at 85.979 89.916 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12171,7 +12020,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "D10")
+					(reference "D20")
 					(unit 1)
 				)
 			)
@@ -12266,7 +12115,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce79885a-acbd-4451-8863-6adef7c0d520")
-		(property "Reference" "R12"
+		(property "Reference" "R22"
 			(at 109.855 109.855 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12341,7 +12190,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "R12")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -12359,7 +12208,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf1eff9d-8567-48f9-a03c-d2b90768904b")
-		(property "Reference" "CN6"
+		(property "Reference" "CN5"
 			(at 243.84 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12416,6 +12265,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 236.855 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6d17a207-57eb-4dc2-826d-3912ef53badb")
 		)
@@ -12425,7 +12285,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "CN6")
+					(reference "CN5")
 					(unit 1)
 				)
 			)
@@ -12504,6 +12364,98 @@
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
 					(reference "#PWR0101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "symbol:FRC0603F82R0TS")
+		(at 117.475 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d5122829-0036-4b40-897d-cc2bb9562ba5")
+		(property "Reference" "R25"
+			(at 117.475 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "82R"
+			(at 117.475 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "footprint:R0603"
+			(at 117.475 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 115.189 82.423 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 117.475 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2907073"
+			(at 117.475 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a722830e-f2a9-4ad2-a75c-06d0e7959fde")
+		)
+		(pin "2"
+			(uuid "e51f3e20-dc40-4846-821a-324c7efaeedb")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -12909,7 +12861,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc7906e4-2141-4dc0-98e2-aa57d919e918")
-		(property "Reference" "Q4"
+		(property "Reference" "Q5"
 			(at 183.515 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13010,7 +12962,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "Q4")
+					(reference "Q5")
 					(unit 1)
 				)
 			)
@@ -13172,6 +13124,98 @@
 		)
 	)
 	(symbol
+		(lib_id "symbol:FRC0603F82R0TS")
+		(at 117.475 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ea1fcfd7-b237-4d1a-b152-6157bbdabfa1")
+		(property "Reference" "R26"
+			(at 117.475 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "82R"
+			(at 117.475 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "footprint:R0603"
+			(at 117.475 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 115.189 90.043 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 117.475 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2907073"
+			(at 117.475 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c0afb6f-05ba-4db1-ab17-2e5f5a775d0f")
+		)
+		(pin "2"
+			(uuid "198ffdd5-b8f9-4b01-92fb-382d373a9ffa")
+		)
+		(instances
+			(project "SPARK (Smart Power Allocation & Regulation Kit)"
+				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "symbol:GCM188R71H104KA57J")
 		(at 290.195 -21.59 90)
 		(unit 1)
@@ -13182,7 +13226,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb0b4a28-fbe0-4d38-a045-407b43d11888")
-		(property "Reference" "C30"
+		(property "Reference" "C28"
 			(at 214.63 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13259,7 +13303,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "C30")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -13521,7 +13565,7 @@
 				)
 			)
 		)
-		(property "Value" "SDI"
+		(property "Value" "MOSI"
 			(at 118.745 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13916,7 +13960,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fdf733f0-6a68-4055-8519-a926e0cf4ade")
-		(property "Reference" "R10"
+		(property "Reference" "R21"
 			(at 91.44 68.5799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13993,7 +14037,7 @@
 		(instances
 			(project "SPARK (Smart Power Allocation & Regulation Kit)"
 				(path "/9e6c0e35-83e5-43a1-8cfc-dfb0a27aba87/d4a87fd1-ca16-4128-ad3a-dede07baa439"
-					(reference "R10")
+					(reference "R21")
 					(unit 1)
 				)
 			)
