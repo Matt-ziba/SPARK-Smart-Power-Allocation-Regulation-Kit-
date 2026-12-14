@@ -14,7 +14,7 @@ The input is fused by a standard automotive blade fuse, allowing for easy replac
 ## **Output**
 SPARK has 4x 24V outputs, which can be independently current controlled, and each output channel has a variety of safety features, such as OVP, UVP, OCP, SCP and RCB.
 
-With every output channel enabled, each of them can provide up to 1.6A of current, and with only two channels enabled, each can provide a maximum of 2.45A, allowing **SPARK** to power relatively current hungry devices. Each output channel has 2x indicator LEDs (green and red), which can be configured to show a number of states, although intended primarily for ON/OFF(or fault) indication.
+With every output channel enabled, each of them can provide up to 1.6A of current, and with only two channels enabled, each can provide a maximum of 2.45A, allowing **SPARK** to power relatively current hungry devices.
 
 Each of the **SPARK** output channels can be configured with a wide array of functions, the most notable of them include: 
 - A low frequency PWM mode, capable of running at a maximum of around 2kHz. This allows for things like:
@@ -39,7 +39,7 @@ You can also control how **SPARK** will handle fault events on each individual o
 - Per-channel reverse current fault monitoring
 - Supply voltage monitoring
 
-Last but not least, there are 8x 1206 LEDs positioned at the output terminations, which are mainly intended for channel state indication (ON/OFF), but can be programmed to toggle during whatever event the user wants. The default configuration for these is 4x green and 4x red LEDs, but they can be potentially replaced with LEDs of other colors, as long as their forward voltage doesn't exceed around 2.7V.
+Last but not least, there are 8x 1206 LEDs positioned at the output terminations, which are mainly intended for channel state indication (ON/OFF), but can be programmed to toggle during whatever event the user wants. The default configuration for these is 4x green (yellow green, because emerald green has too high of a forward voltage) and 4x red LEDs, but they can potentially be replaced with LEDs of other colors, as long as their forward voltage doesn't exceed around 2.7V.
 
 ## **Connectivity**
 **SPARK** was designed with connectivity and modularity in mind, and thus features multiple interfaces for communication with either control systems, or peripheral devices.
