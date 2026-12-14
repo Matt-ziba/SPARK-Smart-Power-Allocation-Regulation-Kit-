@@ -53,7 +53,7 @@ If you use SPARK in conjunction with a PLC, then you will probably need to termi
 
 A version of the board, with a spring terminal RS-422/RS-485 I/O connection is planned.
 
-The RS-422/RS-485 interface can be used with Modbus, DNP3, HLDC or other proprietary protocols. It's up to the user to program their preffered protocol into their firmware.
+The RS-422/RS-485 interface can be used with Modbus, DNP3, HLDC or other proprietary protocols. It's up to the user to program their preferred protocol into their firmware.
 
 ### **Peripheral UART and I2C interface**
 **SPARK** contains UART and I2C headers tied to the board's MCU. This allows for connecting of peripheral devices. Such as WiFi or Bluetooth enabled HAT devices, or control boards and other devices in the case of the UART header. And displays, extra memory, rtc chips or I/O expanders and other devices in the case of the I2C header.
