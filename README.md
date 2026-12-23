@@ -39,7 +39,7 @@ You can also control how **SPARK** will handle fault events on each individual o
 - Per-channel reverse current fault monitoring
 - Supply voltage monitoring
 
-Last but not least, there are 8x 1206 LEDs positioned at the output terminations, which are mainly intended for channel state indication (ON/OFF), but can be programmed to toggle during whatever event the user wants. The default configuration for these is 4x green (yellow green, because emerald green has too high of a forward voltage) and 4x red LEDs, but they can potentially be replaced with LEDs of other colors, as long as their forward voltage doesn't exceed around 2.7V.
+Last but not least, there are 8x 1206 LEDs positioned at the output terminations, which are mainly intended for channel state indication (ON/OFF), but can be programmed to toggle during whatever event the user wants. The default configuration for these is 4x green (yellow green, because emerald green has too high of a forward voltage) and 4x red LEDs, but they can potentially be replaced with LEDs of other colors, as long as their forward voltage doesn't exceed around 2.7V (You also have to change R25 (for D18, D20, D22 and D24) and R26 (for D19, D21, D23 and D25) accordingly. The average current flowing through each LED will be (3.3V/R)/4.
 
 ## **Connectivity**
 **SPARK** was designed with connectivity and modularity in mind, and thus features multiple interfaces for communication with either control systems, or peripheral devices.
