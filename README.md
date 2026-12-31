@@ -66,7 +66,7 @@ This makes **SPARK** highly versatile and customizable, and offers the user the 
 ## **USAGE**
 After assembling and programming the board via the SWD header (designed mainly for the STLINK-V3MINIE, but you can use any SWD programming tool), you just connect power to it and then use the features in a manner defined by your firmware. 
 
-The firmware included in the repo is meant as a very bare bones implementation of individual features, and needs improvement to actually be viable during actual use. You can make your own firmware, or try to work with the provided base. 
+The firmware included in the repo is meant as a very bare bones implementation of individual features, and needs improvement to actually be viable during actual use. You can make your own firmware, or try to work with the provided base. If you do not want to use the included firmware base, the repo contains the .ioc file needed for making your own firmware from the ground up.
 
 In order to use the RS-422/485 transceiver, you need to firstly configure the DIP switch for your mode of operation. The below table shows the DIP switch positions of each of the 4 operation modes:
 
