@@ -51,7 +51,7 @@ An RJ45 connector allows for use of ethernet cables for this purpose. Ethernet c
 
 If you use SPARK in conjunction with a PLC, then you will probably need to terminate your own cable, or just cut off the RJ45 connector off one end of the cable. You can also omit soldering the RJ45 connector, and either solder wires from a cable directly to the pads, or use a panel mount connector, which you solder with short wires to the pads.
 
-A version of the board, with a spring terminal RS-422/RS-485 I/O connection is planned.
+A version of the board, with a spring terminal RS-422/RS-485 I/O connection might be made in the future.
 
 The RS-422/RS-485 interface can be used with Modbus, DNP3, HLDC or other proprietary protocols. It's up to the user to program their preferred protocol into their firmware.
 
@@ -64,7 +64,19 @@ This makes **SPARK** highly versatile and customizable, and offers the user the 
 **SPARK** includes a power monitoring IC (INA226), allowing for the total power consumption of both **SPARK** and connected systems to be measured. If using a battery supply, this also allows for accurate SOC readings.
 
 ## **USAGE**
-After assembling and programming the board via the SWD header (designed mainly for the STLINK-V3MINIE, but you can use any SWD programming tool), you just connect power to it and then use the features in a manner defined by your firmware.
+After assembling and programming the board via the SWD header (designed mainly for the STLINK-V3MINIE, but you can use any SWD programming tool), you just connect power to it and then use the features in a manner defined by your firmware. 
+
+The firmware included in the repo is meant as a very bare bones implementation of individual features, and needs improvement to actually be viable during actual use. You can make your own firmware, or try to work with the provided base. 
+
+In order to use the RS-422/485 transceiver, you need to firstly configure the DIP switch for your mode of operation. The below table shows the DIP switch positions of each of the 4 operation modes:
+
+|DIP SWITCH POSITIONS                 |1  |2  |3  |4  |5  |6  |
+|-------------------------------------|---|---|---|---|---|---|
+|HALF DUPLEX (NO TERMINATION RESISTOR)|0  |0  |0  |1  |1  |1  |
+|HALF DUPLEX (TERMINATION RESISTOR)   |0  |1  |0  |1  |1  |1  |
+|FULL DUPLEX (NO TERMINATION RESISTOR)|1  |0  |1  |0  |0  |0  |
+|FULL DUPLEX (TERMINATION RESISTOR)   |1  |1  |1  |0  |0  |0  |
+
 
 *More documentation is currently being worked on.*
 
